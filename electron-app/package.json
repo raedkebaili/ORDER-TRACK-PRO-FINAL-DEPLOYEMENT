@@ -1,0 +1,9 @@
+{
+  "name": "ordertrack-pro",
+  "version": "1.0.0",
+  "description": "OrderTrack Pro — Gestionnaire de Commandes KACEM GROUP",
+  "main": "main.js",
+  "author": "KACEM GROUP",
+  "license": "UNLICENSED",
+  "private": true
+}
